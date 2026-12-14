@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#1a2340">
+<title>yogaedu.org: tools for yoga education</title>
+<meta name="description" content="Free, accessible tools for yoga education: study aids for mantra, scripture and the yogic calendar, from Yogic Approach.">
+<link rel="canonical" href="https://yogaedu.org/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="yogaedu.org">
+<meta property="og:title" content="yogaedu.org: tools for yoga education">
+<meta property="og:description" content="Free, accessible tools for yoga education: study aids for mantra, scripture and the yogic calendar.">
+<meta property="og:url" content="https://yogaedu.org/">
+<link rel="preload" href="fonts/Spectral-Regular-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"YS Serif";src:url(fonts/Spectral-Regular-latin.woff2) format("woff2");font-display:swap;unicode-range:U+0000-024F,U+1E00-1EFF,U+2000-206F}
+@font-face{font-family:"YS Serif";src:url(fonts/NotoSerifDevanagari-wght-deva.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0900-097F,U+A8E0-A8FF,U+1CD0-1CFF}
+:root{--bg:#1a2340;--card:#232d52;--text:#efe9dc;--muted:#b9bfd3;--accent:#e8b860;--rule:#3a4670}
+*{box-sizing:border-box;min-width:0}
+html{color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 "YS Serif",Georgia,serif;overflow-x:clip}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:60rem;margin:0 auto;padding:0 16px}
+header{padding:56px 0 24px;border-bottom:1px solid var(--rule)}
+h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.05;margin:0 0 12px;font-weight:400}
+.lede{font-size:1.15rem;color:var(--muted);max-width:38rem;margin:0}
+.tools{list-style:none;margin:32px 0;padding:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr))}
+.tools li{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:20px}
+.tools h2{font-size:1.2rem;margin:0 0 6px;font-weight:400}
+.tools h2 a{text-decoration:none}
+.tools h2 a:hover{text-decoration:underline}
+.tools p{margin:0;color:var(--muted)}
+.soon{display:inline-block;margin-top:8px;font-size:.85rem;color:var(--text);border:1px solid var(--rule);border-radius:999px;padding:1px 10px}
+footer{border-top:1px solid var(--rule);padding:24px 0 48px;color:var(--muted);font-size:.95rem}
+footer p{margin:4px 0}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>yogaedu.org</h1>
+    <p class="lede">Free, accessible tools for yoga education: study aids for mantra, scripture and the yogic calendar, that open in any browser.</p>
+  </div>
+</header>
+<main class="wrap">
+  <ul class="tools">
+    <li><h2><a href="https://yogaedu-org.github.io/dmv-kavacham-study-tool/">Daśa Mahāvidyā Kavacham</a></h2><p>Learn the verses of the Kavacham, with their meanings, in Devanagari and transliteration.</p></li>
+    <li><h2><a href="https://yogaedu-org.github.io/sutra-reader/">Sūtra Reader</a></h2><p>Patañjali's Yoga Sūtras one sūtra at a time, from the text into daily life.</p></li>
+    <li><h2><a href="https://yogaedu-org.github.io/lnmy-reader/">Yajña Reader</a></h2><p>Readings for the Lakshmi-Narayana Mahāyajña, on a screen a whole room can follow.</p></li>
+    <li><h2>Pañchāṅga Explorer</h2><p>Tithis, lunar days and solar days, explained and drawn.</p><span class="soon">Coming soon</span></li>
+    <li><h2>Kirtan collection</h2><p>Kirtans of the Satyananda Yoga tradition, searchable by words and by tune.</p><span class="soon">Planned</span></li>
+  </ul>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Made by <a href="https://yogicapproach.com/">Yogic Approach</a>. Talks, events and practice are there.</p>
+    <p><a href="https://github.com/yogaedu-org">Source on GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>
