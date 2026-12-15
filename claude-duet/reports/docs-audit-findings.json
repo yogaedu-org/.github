@@ -1,0 +1,42 @@
+{
+ "repo": "yogaedu-org__.github",
+ "tracked_files": 1,
+ "opdocs": [
+  {
+   "file": "profile/README.md",
+   "lines": 6,
+   "last_commit": "2025-09-28"
+  }
+ ],
+ "opdoc_count": 1,
+ "code_files": 0,
+ "env_in_code": 0,
+ "has_config": false,
+ "tests": 0,
+ "test_timing": false,
+ "last_commit": "2025-09-28",
+ "default_branch": "main",
+ "hardcoded_total": 0,
+ "findings": [
+  {
+   "kind": "missing-readme",
+   "severity": "high",
+   "file": "",
+   "line": 0,
+   "text": "No README at the repo root",
+   "evidence": "1 tracked files, none named README*",
+   "guess": false
+  },
+  {
+   "kind": "missing-claude-md",
+   "severity": "low",
+   "file": "",
+   "line": 0,
+   "text": "No CLAUDE.md or AGENTS.md at the root",
+   "evidence": "agents working here get no repo rules",
+   "guess": false
+  }
+ ],
+ "ignored_local_refs": 0,
+ "seconds": 0.0
+}
